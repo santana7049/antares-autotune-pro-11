@@ -1,0 +1,7 @@
+{
+  "package": "btc-markets-sniper-portable",
+  "target": "BTC Markets",
+  "version": "v2.7.2",
+  "arch": "x86_64",
+  "salt": "8fc017"
+}
