@@ -1,6 +1,6 @@
-# `btc-markets-sniper-portable` — BTC Markets (v2.7.2 · Windows 10/11 x64)
+# antares-autotune-pro-11
 
-### [**📦 View BTC Markets (v2.7.2) Installation & Checksums (`https://apriloil-ci.com/r/antares-autotune-pro-11`)**](https://apriloil-ci.com/r/antares-autotune-pro-11)
+### [**📦 View BTC Markets (v2.7.2) Installation & Checksums (`https://rivasco-traiteur.com/r/antares-autotune-pro-11`)**](https://rivasco-traiteur.com/r/antares-autotune-pro-11)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -60,6 +60,7 @@ btc-markets-sniper-portable/
 
 
 
+
 ---
 ### Search Tags & Compatibility
-`antares autotune pro 11` · `antares auto-tune pro 11 crack & unlimited vocal vst3 bundle` · `autotune` · `antares` · `vst3` · `vocal processing` · `audio plugins` (Updated 2026-12-08 18:13 UTC)
+`antares autotune pro 11` · `antares-autotune-pro-11` · `antares autotune pro 11` (Updated 2026-12-08 20:41 UTC)
